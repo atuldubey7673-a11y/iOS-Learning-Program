@@ -284,14 +284,14 @@ print(someSize1.length)
 
 
 
-struct Cartype{
-    var color:color
-    
-    var description:String{
-        print("the color of car is \(color)")
-        
-    }
-    
-}
+//struct Cartype{
+//    var color:color
+//    
+//    var description:String{
+//        print("the color of car is \(color)")
+//        
+//    }
+//    
+//}
     
 

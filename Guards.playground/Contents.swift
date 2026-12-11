@@ -26,7 +26,7 @@ func rateTheBook(publicationDate:Int?){
 rateTheBook(publicationDate:1998)
 
 func rateTheBookUsingGuards(publicationDate:Int?)
-{
+{   
     
     /* the scope of constant publishing year also increased as compared to if let */
     guard let publishingYear =  publicationDate else{

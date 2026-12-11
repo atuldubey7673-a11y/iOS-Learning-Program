@@ -8,7 +8,7 @@ class MapViewController: UIViewController {
         let mapView = MKMapView()
 
         let coordinate = CLLocationCoordinate2D(
-            latitude: 28.4595,
+            latitude: 28.4258,
             longitude: 77.0266
         )
 
